@@ -15,8 +15,7 @@ import (
 	"golang.org/x/oauth2"
 )
 
-const (
-	prefix    = "."         // chat messages starting with this are treated as commands
+const (        
 	tokenFile = "token.tok" // cached Xbox login
 )
 
